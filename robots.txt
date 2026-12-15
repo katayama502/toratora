@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://katayama502.github.io/toratora/sitemap.xml

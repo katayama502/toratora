@@ -1,121 +1,270 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="assets/ogp.png">
-    <title>寅虎食堂 - Toratora Syokudou</title>
-    <meta name="description" content="本日のメニューはInstagramをチェック！ポップで親しみやすい寅虎食堂へようこそ。">
-    
-    <!-- OGP -->
-    <meta property="og:title" content="寅虎食堂 - Toratora Syokudou">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.youcafe.jp/"> <!-- Assuming URL structure or placeholder -->
-    <meta property="og:image" content="https://www.youcafe.jp/assets/ogp.png"> <!-- Absolute path usually required for OGP, using placeholder base for now or relative if supported locally -->
-    <meta property="og:description" content="お腹も心も満たされる場所。本日のメニューはInstagramをチェック！">
-    <meta property="og:site_name" content="寅虎食堂">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="assets/character_base.png">
+  <title>寅虎食堂（とらとら食堂）｜益田駅前の手作りお弁当</title>
+  <meta name="description" content="益田駅前の寅虎食堂（とらとら食堂）。手作りのあたたかいお弁当で、みんなの毎日を応援します。公式LINEで、デジタルスタンプカードやお知らせをお届けしています。">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <!-- OGP -->
+  <meta property="og:title" content="寅虎食堂（とらとら食堂）｜益田駅前の手作りお弁当">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.youcafe.jp/">
+  <meta property="og:image" content="https://www.youcafe.jp/assets/ogp.png">
+  <meta property="og:description" content="お腹も心も満たされる場所。公式LINEでデジタルスタンプカードはじめました！">
+  <meta property="og:site_name" content="寅虎食堂">
+  <meta name="theme-color" content="#FF9F1C">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-container">
-            <h1 class="logo">
-                <img src="assets/character_base.png" alt="寅虎食堂" height="60" class="logo-img">
-            </h1>
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="#concept">コンセプト</a></li>
-                    <li><a href="#menu">メニュー</a></li>
-                    <li><a href="#access">アクセス</a></li>
-                </ul>
-            </nav>
-            <button class="mobile-menu-btn" aria-label="メニューを開く">
-                <span></span><span></span><span></span>
-            </button>
+  <!-- ヘッダー -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="寅虎食堂 トップへ">
+        <img src="assets/character_base.png" alt="" width="48" height="48" class="brand-icon">
+        <span class="brand-name">寅虎食堂<small>とらとら食堂</small></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="ページ内メニュー">
+        <ul>
+          <li><a href="#concept">コンセプト</a></li>
+          <li><a href="#line">公式LINE</a></li>
+          <li><a href="#menu">メニュー</a></li>
+          <li><a href="#access">アクセス</a></li>
+        </ul>
+      </nav>
+      <a href="https://line.me/R/ti/p/@747bbsrk" class="btn btn-line btn-sm header-line" target="_blank" rel="noopener">
+        <span class="line-mark" aria-hidden="true">LINE</span>友だち追加
+      </a>
+      <button class="menu-btn" type="button" aria-label="メニューを開く" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ヒーロー -->
+    <section class="hero">
+      <div class="hero-deco" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+        <span class="float-item fi-1">🍙</span>
+        <span class="float-item fi-2">🍱</span>
+        <span class="float-item fi-3">🥢</span>
+        <span class="float-item fi-4">🍳</span>
+        <span class="float-item fi-5">⭐</span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-badge reveal">益田駅前のお弁当やさん</p>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line-in">お腹も心も</span></span>
+            <span class="line-wrap"><span class="line-in"><em class="marker">満たされる</em>場所。</span></span>
+          </h1>
+          <p class="hero-lead reveal">手作りのあたたかいお弁当で、<br>あなたの毎日を元気に応援します。</p>
+          <div class="hero-cta reveal">
+            <a href="https://line.me/R/ti/p/@747bbsrk" class="btn btn-line btn-lg shine" target="_blank" rel="noopener">
+              <span class="line-mark" aria-hidden="true">LINE</span>
+              <span>友だち追加でスタンプをためる</span>
+            </a>
+            <a href="#menu" class="btn btn-ghost btn-lg">今日のお弁当を見る</a>
+          </div>
         </div>
-    </header>
-
-    <main>
-        <section class="hero">
-            <div class="hero-bg-shapes">
-                <div class="shape shape-1"></div>
-                <div class="shape shape-2"></div>
-                <div class="shape shape-3"></div>
-            </div>
-            <div class="container hero-content">
-                <h2 class="hero-title">
-                    お腹も心も<br class="desktop-br">
-                    <span class="highlight">満たされる</span>場所
-                </h2>
-                <p class="hero-subtitle">本日のお弁当は？</p>
-                <a href="#menu" class="btn btn-primary btn-large wobble">今日のお弁当を見る</a>
-            </div>
-        </section>
-
-        <section id="concept" class="section concept">
-            <div class="container">
-                <h2 class="section-title">Concept</h2>
-                <div class="concept-content">
-                    <div class="concept-text">
-                        <h3>みんなの<br class="desktop-br">元気の源に。</h3>
-                        <p>寅虎食堂は、誰もが気軽に立ち寄れる<br class="desktop-br">街の食卓です。</p>
-                        <p>手作りの温かさと、<br class="desktop-br">栄養満点のごはんで、<br class="desktop-br">あなたの一日を応援します。</p>
-                    </div>
-                    <div class="concept-visual">
-                        <div class="circle-image">
-                            <img src="assets/character_base.png" alt="寅虎キャラクター" class="concept-character">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="menu" class="section menu">
-            <div class="container">
-                <h2 class="section-title">Today's Menu</h2>
-                <div class="menu-card">
-                    <div class="menu-illustration">
-                    <img src="assets/menu_illustration.png" alt="温かみのある定食のイラスト" width="200" height="auto">
-                </div>
-                    <h3>メニューは<br class="desktop-br">Instagramでチェック！</h3>
-                    <p>日替わり弁当や季節の特別弁当など、<br class="desktop-br">最新情報は毎日更新しています。</p>
-                    <a href="https://www.instagram.com/toratorasyokudouekimae/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
-                        <span class="icon">📸</span> @toratorasyokudouekimae
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section id="access" class="section access">
-            <div class="container">
-                <h2 class="section-title">Access</h2>
-                <div class="access-grid">
-                    <div class="access-info">
-                        <dl>
-                            <dt>店名</dt>
-                            <dd>寅虎食堂 (Toratora Syokudou)</dd>
-                            <dt>リンク</dt>
-                            <dd><a href="https://www.instagram.com/toratorasyokudouekimae/" target="_blank">Instagram</a></dd>
-                        </dl>
-                    </div>
-                    <!-- Google Map -->
-                    <div class="map-container">
-                        <iframe src="https://maps.google.com/maps?q=〒698-0033%20島根県益田市元町１−５&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <p>&copy; 2026 Toratora Syokudou.</p>
+        <div class="hero-visual reveal">
+          <div class="hero-plate">
+            <img src="assets/menu_illustration.png" alt="あたたかい定食のイラスト" width="1024" height="1024" class="hero-food">
+            <span class="steam s1" aria-hidden="true"></span>
+            <span class="steam s2" aria-hidden="true"></span>
+            <span class="steam s3" aria-hidden="true"></span>
+          </div>
+          <img src="assets/character_base.png" alt="とらとらのキャラクター" width="500" height="500" class="hero-tora">
+          <p class="speech" aria-hidden="true">いらっしゃいがお〜！</p>
         </div>
-    </footer>
+      </div>
+      <a href="#concept" class="scroll-hint" aria-label="下へスクロール"><span></span></a>
+    </section>
+
+    <!-- 流れる帯 -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>手作りのお弁当</span><span>🐯</span><span>益田駅前</span><span>🍱</span><span>日替わり・季節のお弁当</span><span>🍙</span><span>公式LINEでスタンプカード</span><span>⭐</span>
+        <span>手作りのお弁当</span><span>🐯</span><span>益田駅前</span><span>🍱</span><span>日替わり・季節のお弁当</span><span>🍙</span><span>公式LINEでスタンプカード</span><span>⭐</span>
+      </div>
+    </div>
+
+    <!-- コンセプト -->
+    <section id="concept" class="section concept">
+      <div class="container">
+        <p class="eyebrow reveal">Concept</p>
+        <h2 class="section-title reveal">みんなの、元気の源に。</h2>
+        <div class="concept-grid">
+          <div class="concept-text reveal">
+            <p>寅虎食堂は、だれもが気軽に立ち寄れる<br class="pc">街の食卓です。</p>
+            <p>手作りのあたたかさと、栄養たっぷりのごはんで、<br class="pc">あなたの一日を応援します。</p>
+            <p>お仕事の合間にも、おうちのごはんにも。<br class="pc">「おいしかった」の笑顔が、わたしたちの元気です。</p>
+          </div>
+          <div class="concept-visual reveal">
+            <div class="ring" aria-hidden="true"></div>
+            <img src="assets/logo.png" alt="とらとら食堂のロゴ" width="1024" height="1024" class="concept-logo">
+          </div>
+        </div>
+
+        <ul class="points">
+          <li class="point reveal">
+            <span class="point-icon" aria-hidden="true">🍳</span>
+            <h3>手作りのあたたかさ</h3>
+            <p>ひとつひとつ、お店で心をこめて作っています。</p>
+          </li>
+          <li class="point reveal">
+            <span class="point-icon" aria-hidden="true">🍱</span>
+            <h3>日替わり・季節のお弁当</h3>
+            <p>毎日食べても飽きない、日替わりと季節の味。</p>
+          </li>
+          <li class="point reveal">
+            <span class="point-icon" aria-hidden="true">💚</span>
+            <h3>公式LINEでおトクに</h3>
+            <p>デジタルスタンプカードで、来るたびにスタンプがたまります。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 公式LINE -->
+    <section id="line" class="section line-section">
+      <div class="wave wave-top" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow eyebrow-light reveal">Official LINE</p>
+        <h2 class="section-title title-light reveal">公式LINE、はじめました！</h2>
+        <p class="line-lead reveal">友だち追加するだけで、<b>デジタルスタンプカード</b>が使えます。<br class="pc">紙のカードを持ち歩かなくても、スマホひとつでスタンプがたまります。</p>
+
+        <div class="line-card reveal">
+          <div class="phone" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="chat-head"><img src="assets/character_base.png" alt="" width="28" height="28">寅虎食堂</div>
+              <div class="bubble b1">友だち追加ありがとうがお〜！🐯</div>
+              <div class="bubble b2">スタンプカードは、下のメニューから開けます👇</div>
+              <div class="stamp-card">
+                <p>STAMP CARD</p>
+                <div class="stamps">
+                  <span class="stamp on">🐯</span><span class="stamp on">🐯</span><span class="stamp on">🐯</span><span class="stamp"></span><span class="stamp"></span>
+                  <span class="stamp"></span><span class="stamp"></span><span class="stamp"></span><span class="stamp"></span><span class="stamp gift">🎁</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="benefits">
+            <div class="benefit">
+              <span class="benefit-icon" aria-hidden="true">🎫</span>
+              <div><h3>デジタルスタンプカード</h3><p>お会計のときに、LINEの会員証を見せるだけ。スタンプがたまると、うれしいごほうびも。</p></div>
+            </div>
+            <div class="benefit">
+              <span class="benefit-icon" aria-hidden="true">📣</span>
+              <div><h3>お店からのお知らせ</h3><p>新しいお弁当や、お休みのお知らせをLINEでお届けします。</p></div>
+            </div>
+            <div class="benefit">
+              <span class="benefit-icon" aria-hidden="true">✨</span>
+              <div><h3>これから、もっと便利に</h3><p>新しい機能を少しずつ追加していきます。楽しみにお待ちください！</p></div>
+            </div>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal"><span class="step-num">1</span><p>下のボタンから<br><b>友だち追加</b></p></li>
+          <li class="step reveal"><span class="step-num">2</span><p>メニューから<br><b>かんたん会員登録</b></p></li>
+          <li class="step reveal"><span class="step-num">3</span><p>お会計のときに<br><b>会員証を見せる</b></p></li>
+        </ol>
+
+        <div class="line-cta reveal">
+          <a href="https://line.me/R/ti/p/@747bbsrk" class="btn btn-line btn-xl shine" target="_blank" rel="noopener">
+            <span class="line-mark" aria-hidden="true">LINE</span>
+            <span>友だち追加する</span>
+          </a>
+          <p class="line-id">LINE ID：<b>@747bbsrk</b>（LINEアプリの「友だち追加」から検索できます）</p>
+        </div>
+      </div>
+      <div class="wave wave-bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- メニュー -->
+    <section id="menu" class="section menu">
+      <div class="container">
+        <p class="eyebrow reveal">Today's Menu</p>
+        <h2 class="section-title reveal">今日のお弁当は？</h2>
+        <div class="menu-card reveal">
+          <div class="menu-illust">
+            <img src="assets/menu_illustration.png" alt="定食のイラスト" width="1024" height="1024">
+          </div>
+          <div class="menu-body">
+            <h3>メニューは<br>Instagramでチェック！</h3>
+            <p>日替わり弁当や季節の特別弁当など、最新のメニューを毎日更新しています。</p>
+            <a href="https://www.instagram.com/toratorasyokudouekimae/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+              <span aria-hidden="true">📸</span> @toratorasyokudouekimae
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- アクセス -->
+    <section id="access" class="section access">
+      <div class="container">
+        <p class="eyebrow reveal">Access</p>
+        <h2 class="section-title reveal">お店へのアクセス</h2>
+        <div class="access-grid">
+          <div class="access-info reveal">
+            <dl>
+              <dt>店名</dt>
+              <dd>寅虎食堂（とらとら食堂）</dd>
+              <dt>住所</dt>
+              <dd>〒698-0033<br>島根県益田市元町1-5</dd>
+              <dt>ご予約・<br>お問い合わせ</dt>
+              <dd>お電話にて承っています</dd>
+              <dt>SNS</dt>
+              <dd class="sns">
+                <a href="https://line.me/R/ti/p/@747bbsrk" target="_blank" rel="noopener">公式LINE</a>
+                <a href="https://www.instagram.com/toratorasyokudouekimae/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              </dd>
+            </dl>
+          </div>
+          <div class="map reveal">
+            <iframe title="寅虎食堂の地図" src="https://maps.google.com/maps?q=〒698-0033%20島根県益田市元町１−５&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 最後のお誘い -->
+    <section class="final-cta">
+      <div class="container final-inner reveal">
+        <img src="assets/character_base.png" alt="" width="500" height="500" class="final-tora">
+        <div>
+          <h2>スタンプをためて、<br>おいしくおトクに！</h2>
+          <p>まずは公式LINEの友だち追加から。<br>お店でお待ちしています🐯</p>
+          <a href="https://line.me/R/ti/p/@747bbsrk" class="btn btn-line btn-lg shine" target="_blank" rel="noopener">
+            <span class="line-mark" aria-hidden="true">LINE</span><span>友だち追加する</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">寅虎食堂 <small>Toratora Syokudou</small></p>
+      <p class="copy">&copy; 2026 Toratora Syokudou.</p>
+    </div>
+  </footer>
+
+  <!-- スマホ：画面下にいつも出るLINEボタン -->
+  <a href="https://line.me/R/ti/p/@747bbsrk" class="sticky-line" target="_blank" rel="noopener">
+    <span class="line-mark" aria-hidden="true">LINE</span>
+    <span>友だち追加でスタンプカード</span>
+  </a>
 </body>
 </html>
